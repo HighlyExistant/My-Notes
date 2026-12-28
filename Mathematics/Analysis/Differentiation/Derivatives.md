@@ -159,3 +159,8 @@ $$
 		cos(x) & 1
 	\end{bmatrix}
 $$
+# Derivation Tecniques
+## Roots
+Let $$y=\sqrt[3]{x^2}$$
+When we use chain rule directly, this can be a very confusing, that said, if we change the problem to: $$y^3=x^2$$We can use chain rule to convert this to derive it to $$3y^2y'=2x$$Which can be simplified to: $$y'=\frac{2x}{3y^2}$$
+We know what $y$ equals so this simplifies to: $$y'=\frac{2x}{3\sqrt[3]{x^2}}$$

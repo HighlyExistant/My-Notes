@@ -29,7 +29,7 @@ $$\forall \epsilon > 0, \forall m\in \mathbb{R}, \exists n\in \mathbb{N}\text{ s
 # Countability and Uncountability
 Any set that can be enumerated by $\mathbb{N}$ is countable. This makes $\mathbb{N}, \mathbb{Z}$ and $\mathbb{Q}$ countable infinities because they have the same [[Set Theory#Cardinality|cardinality]]. However $\mathbb{R}$ is uncountably infinite as there is no bijection in $\mathbb{Z}$.
 # Limits of Sequences
-Convergence on [[Sequences|sequences]] is defined as follows:
+Convergence on [[Mathematics/Analysis/Sequences/Sequences|sequences]] is defined as follows:
 
 A sequence $a_n$ converges to a real number $a$ if, for every positive number $\epsilon$, there exists $N\in\mathbb{N}$ such that whenever $n\geq N$ it follows that $|a_n-a|<\epsilon$.
 

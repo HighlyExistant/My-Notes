@@ -4,8 +4,7 @@
 # Vocabulary
 * ==**Muff**==: A woman's genitals.
 # Introduction
-
-The purpose of the zine as ==**Mira Bellwether**== puts it, is to converse with other trans woman about how they like to fuck. They point to the fact that for trans woman, there no "instruction manual", on how their bodies work.
+The purpose of the zine as ==**Mira Bellwether**== puts it, is to converse with other trans woman about how they like to fuck. They point to the fact that for trans woman, theres no "instruction manual", on how their bodies work.
 # Principles of this Zine
 1. We benefit from the sharing of knowledge.
 2. The form of someone's body doesn't determine what that body means, works or what it can do. (Basically just because it looks like a penis, doesn't mean it works like a penis, "In point of fact it doesn't, at least not most of the time").

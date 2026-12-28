@@ -2,10 +2,12 @@
 * Person that's teaching me: Dr. Jose Emilio.
 # Preliminary
 1. [[Set Theory]]
-2. [[Sequences]]
+2. [[Mathematics/Analysis/Sequences/Sequences]]
 # The Characteristic Polynomial of a Sequence
 The way we find the characteristic polynomial of a sequence is by the given number of initial values $k$, where $a_n$ are the initial values. We define it by $$a_n=c_1a_{n-1}+c_2a_{n-2}+...+c_ka_{n-k}$$where $c_1,...,c_k$ are constants. It is called the linear homogeneous equation with constant coefficients. To try and find a close formed solution of the form $a_n=r^n$, we utilize the characteristic polynomial of the form: $$p(r)=r^k-c_1r^{k-1}-c_2r^{k-2}-...-c_k$$
 
+# Kronecker Delta Function
+The Kronecker delta function, denoted by $\delta_{ij}$ is defined as: $$\delta_{ij}=\begin{cases}1 \text{ if }i=j \\ 0 \text{ if }i\neq j\end{cases}$$
 # The Characteristic Function
 ## Definition
 Given a set $A$, then the characteristic function $f_A(x)$ is: $$f_A(x)=\begin{cases}x\in A:1\\x\not\in A: 0\end{cases}$$
@@ -16,7 +18,7 @@ Given a universal set $U$ then the characteristic function has the following pro
 3. $f_{A\oplus B}(x)=f_A(x)+f_B(x)-2f_A(x)f_B(x)$
 4. $f_\overline{A}(x)=1-f_A(x)$
 # String or Words
-A string is a finite [[Sequences|sequence]] of symbols, be it letters, numbers, etc. This can be represented for example as:
+A string is a finite [[Mathematics/Analysis/Sequences/Sequences|sequence]] of symbols, be it letters, numbers, etc. This can be represented for example as:
 	abcdefg
 or
 	1234567
@@ -50,7 +52,7 @@ The regular expression $a\vee b$ represents a string which can be either $a$ or 
 ### Asterisk Symbol
 The regular expression $(a)^*$ is used to represent all possible expressions which can be formed via the string $a$.
 # Arrays
-It is a [[Sequences|sequence]] of positions, in which every position has an element. This is usually represented as `S[n]`.
+It is a [[Mathematics/Analysis/Sequences/Sequences|sequence]] of positions, in which every position has an element. This is usually represented as `S[n]`.
 # Properties of Integers
 ## Well Ordering of Integers
 for any nonempty $S\subseteq \mathbb{Z_{>0}}$, there exists $r\in S$ s.t. $r\leq s$ $\forall s\in S$.

@@ -1,5 +1,3 @@
-# People Involved
-* ==**The Lesbian**==: One of my close friends who has stated they wanted to be referred to as such.
 # Chemicals
 * $THC$: Tetrahydrocannabinol: What gets you high.
 	* Indica: Stereotypically this is the sleepy one. Occasionally used to help sleep.
@@ -20,3 +18,4 @@
 Not the same thing as overdosing. Although it is not life threatening, it can pose health risks. It's like a sensory overload.
 # Sources
 1. [Harvard Health](https://www.health.harvard.edu/blog/cannabidiol-cbd-what-we-know-and-what-we-dont-201808242496)
+2. ==**The Lesbian**==: One of my close friends who has stated they wanted to be referred to as such.

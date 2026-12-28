@@ -20,6 +20,7 @@ Choose some index $n_m$ in the middle of the interval $[n_1,n_2]$. We then compu
 * $T=B_rQ_rT_l+B_lP_lT_r$.
 The final operation is a floating point division: $$S=\frac{T}{BQ}$$
 
+
 # References
 1. [Nick Craig-Wood](https://www.craig-wood.com/nick/articles/pi-chudnovsky/)
 2. [Bin Split Article](https://www.ginac.de/CLN/binsplit.pdf)

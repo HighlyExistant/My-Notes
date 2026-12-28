@@ -21,6 +21,7 @@ Here the added $E(h)$ will go away as $h\to 0$, which is when we want the deriva
 
 We will utilize the previous conclusion to provide the definition when it comes to the multivariable case. Here since we are dealing with multiple variables, instead of $h$, we will utilize $\Delta x$ and $\Delta y$ to represent that change in a particular variable. We say that a multivariable function is differentiable at $(x_0,y_0)$ if: $$f_x(x_0,y_0)\Delta x+f_y(x_0,y_0)\Delta y+E_1(\Delta x)+E_2(\Delta y)$$where $$\lim_{\Delta x\to 0}\frac{E_1(\Delta x)}{\Delta x}=0, \lim_{\Delta x\to 0}\frac{E_2(\Delta y)}{\Delta y}=0$$This can of course be extended into higher dimensions with more error functions, delta terms and their respective partial derivatives.
 ### Differentiation Rules
+$$$$
 #### Summation Rules
 The derivative of the sum/difference of vectors are the sum/difference of the derivatives of the individual vectors, similar to scalar valued functions: $$\frac{d}{dt}[\textbf{u}(t)\pm\textbf{v}(t)]=\textbf{u}'(t)\pm\textbf{v}'(t)$$ 
 
@@ -52,7 +53,7 @@ The gradient would tell you:
 * The gradient $\nabla f$ is perpendicular to the [[Surfaces#Contour Maps|contour lines]] of $f$.
 * The normal to the surface of $f$ at any particular point.
 # Directional Derivatives
-When we talk about derivatives, we usually make the rate of change of the function, parallel to a particular axis and or [[Linear Algebra#Basis Vectors|basis vector]]. But what if we wanted to take it in any arbitrary direction?. The way we do this is by using direction derivatives. Their definition is provided by a limit, [[Derivatives#Derivative As a Function|similar to that of derivatives]]: $$\lim_{h\to0}{\frac{f(x+hv)-f(x)}{h||v||}}$$where $||v||$ is the [[Topology OLD#Normed Vector Space|magnitude]] of the vector, to make $v$ normed. We can alter this equation to transform it into: $$\frac{1}{||v||}\frac{d}{dt}f(x+tv){\Huge|}_{t=0}$$
+When we talk about derivatives, we usually make the rate of change of the function, parallel to a particular axis and or [[Linear Algebra#Basis Vectors|basis vector]]. But what if we wanted to take it in any arbitrary direction?. The way we do this is by using direction derivatives. Their definition is provided by a limit, [[Derivatives#Derivative As a Function|similar to that of derivatives]]: $$\lim_{h\to0}{\frac{f(x+hv)-f(x)}{h||v||}}$$where $||v||$ is the [[Algebraic Structures#Normed Vector Space|magnitude]] of the vector, to make $v$ normed. We can alter this equation to transform it into: $$\frac{1}{||v||}\frac{d}{dt}f(x+tv){\Huge|}_{t=0}$$
 The notation for directional derivatives is [[Derivatives#Notations|similar to that of regular derivatives]], except it has the vector $\vec{\mathbf{v}}$ as its subscript:
 * $\nabla_{\vec{\mathbf{v}}}f$
 * $\frac{\partial f}{\partial \vec{\mathbf{v}}}$
@@ -86,3 +87,5 @@ Let $f$ be a function with continuous second order partial derivatives on a disk
 2. If $D>0$ and $f_{xx}(a,b)>0$ or $f_{yy}(a,b)>0$ (these are equivalent) then $f(a,b)$ is a local minimum (since the function is increasing).
 3. If $D>0$ and $f_{xx}(a,b)<0$ or $f_{yy}(a,b)<0$ (these are equivalent) then $f(a,b)$ is a local maximum (since the function is decreasing).
 4. If $D=0$ nothing can be said about the function at point $(a,b)$.
+# Jacobian
+The Jacobian of a transformation $T: S\to \mathbb{R}^n$ is the matrix formed by all of their partial derivatives. Let $T: S\to \mathbb{R}^3$ denote $$\begin{matrix}x=g(u,v,w) & y=h(u,v,w) & z=k(u,v,w)\end{matrix}$$Then the Jacobian determinant of $T$ is: $$\frac{\partial(x,y,z)}{\partial(u,v,w)}=\begin{vmatrix}x_u & y_u & z_u \\ x_v & y_v & z_v \\ x_w & y_w & z_w\end{vmatrix}$$What we're interested in is the Jacobian determinant, because this allows us to use the generalized formula for changing the variable in an integral. Namely: $$\iiint_R{f(x,y,z)dV=\iiint_S{f(x(u,v,w), y(u,v,w),z(u,v,w))\frac{\partial(x,y,z)}{\partial(u,v,w)}}}dudvdw$$

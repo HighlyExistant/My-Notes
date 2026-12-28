@@ -12,7 +12,7 @@ from [math.lsu.edu](https://www.math.lsu.edu/~sengupta/7312s02/sigmaalg.pdf) and
 
 * ==**measurable sets**==: What the elements of the $\sigma$-algebra will be called.
 ### Examples
-These examples are fairly similar to that of a [[Topology OLD#Topological Space|topology]], and they are the $\sigma$-algebra over $X$ equal to:
+These examples are fairly similar to that of a [[Topology#Definition|topology]], and they are the $\sigma$-algebra over $X$ equal to:
 1. $\mathcal{X}=\{\emptyset, X\}$. This is also called an **atom**.
 2. $\mathcal{X}=\mathcal{P}(X)$.
 ## Properties

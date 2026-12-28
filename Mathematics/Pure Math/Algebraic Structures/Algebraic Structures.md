@@ -1,4 +1,6 @@
-# Properties
+# Binary Operations
+A binary operation is a function $\mu$ such that $$\mu: X\times X\to X$$
+Typically you will denote this, not as a function, but with an operator like $ab, a+b,a\circ b, a*b$ etc.
 ## Closure
 $\oplus$ is closed under $X$ if $\forall a, b\in X$: $$a\oplus b\in X$$
 ## Associativity
@@ -18,14 +20,17 @@ $b$ is the identity in a structure $X$ if $\forall a \in X$:
 $$a\oplus b=a$$
 ## Inverse
 $\forall a \in G$ there exists $g^{-1}$ called the inverse of $g$ such that $$g \oplus g^{-1} = e$$ such that $e$ is the identity
+## Absorption
+Given two operations $\vee$ and $\wedge$, absorption occurs when $\forall x\in X$ $$a\wedge(a\vee b)=a$$
 ## Idempotency
 A given element $x\in X$ is idempotent under $\oplus$ if $$x\oplus x=x$$
 ## Additivity
 For functions, this means that:
 $$f(x_1+x_2)=f(x_1)+f(x_2)$$
-For relations this means that $$a R b\Rightarrow(a+c)R(b+c)$$
+For general relations this means that $$a R b\Rightarrow(a+c)R(b+c)$$
 ## Homogeneity
-$$f(ax)=af(x)$$
+$$f(ax)=a^kf(x)$$
+for some integer $k$, where $k$ is known as the degree of homogeneity.
 # Structures
 An algebraic structure is a collection of objects with one or more operations that can be performed on those objects. They are represented by an ordered pair $(X, o)$ where $X$ is a set of our objects, and $o$ is the operation it is defining:
 ### Example
@@ -54,17 +59,16 @@ A monoid which also includes commutativity.
 A monoid such that the following equations are satisfied for all $a, b, c\in X$:
 * Right Separation $$ab=ac\Rightarrow b=c$$
 * Left Separation $$ab=cb\Rightarrow a=c$$
-## Groups
-A monoid with the following characteristics:
-* Associativity
-* Identity
-* Inverse
-## Abelian (Commutative) Groups
-Are groups that have the added property of commutativity, that is $a \oplus b = b \oplus a$.
+# Groups
+[[Group Theory|Covered in Group Theory]]
 ## Semirings
-Is a ring without the need for an additive inverse.
+A semiring $(R, \oplus, \cdot)$ is a generalization of rings, which has two binary operations $\oplus$ and $\cdot$ such that:
+* $(R, \oplus)$ is a commutative monoid with identity element $0$.
+* $(R,\cdot)$ is a monoid with identity element $1$.
 ## Rng (Non-unital Ring)
-Is a ring without the need for a multiplicative identity.
+A Rng (or Rong) $(R, \oplus, \cdot)$ is a generalization of rings, which has two binary operations $\oplus$ and $\cdot$ such that:
+* $(R, \oplus)$ is an abelian group.
+* $(R,\cdot)$ is a semigroup.
 ## Rings (Unital Ring)
 A ring is a set also denoted by a capital letter. Here our ring is **$\mathcal{R}$** with 2 operations than can be denoted with $\oplus$ an $*$, where they have the following properties:
 * $\mathcal{R}$ is a commutative group (also known as an Abelian Group) under $\oplus$
@@ -85,7 +89,7 @@ $$such that $1$ here is the multiplicative identity. This is just a complicated 
 * ==**ideal**==: An ideal $I$ is a nonempty subset of $\mathcal{R}$ such that 
 	1. It is closed under addition
 	2. Has the property of ==**absorption**== such that when it is multiplied by the ideal of a ring it is absorbed into its ideal. This can be rephrased as: for $r\in\mathcal{R}$ and $i\in I$ has the property that $ri\in I$ called the left ideal or that $ir\in I$ is satisfied called the right ideal. If both are satisfied it is called two sided ideal. This is because a ring is not necessarily commutative
-	* ==**Example**==: An ideal of the integers can be the set of all even integers $I=\{2n|n \in \mathbb{Z}\}$. This is because it satisfied **1.** closed under addition, any even number summed by an even number gives another even number. **2.** Absorption as when any number is multiplied by an even number, it becomes an even number through associativity: 
+	* ==**Example**==: An ideal of the integers can be the set of all even integers $I=\{2|n \in \mathbb{Z}\}$. This is because it satisfied **1.** closed under addition, any even number summed by an even number gives another even number. **2.** Absorption as when any number is multiplied by an even number, it becomes an even number through associativity: 
 	* ==**Proof**== 
 		* $z \in \mathbb{Z}$ and $i \in I$, then $i=2n$ therefore $iz=2nz$ through associativity it follows that $2(nz)$ and since $\mathbb{Z}$ is closed under multiplication $nz \in \mathbb{Z}$. **Since $\mathbb{Z}$ is a commutative ring it also forms a double ideal**.
 ## Commutative Rings
@@ -135,7 +139,6 @@ These are fields $F$ which also have a [[Relations#Total Order|total ordering]] 
 * The real numbers $\mathbb{R}$ are a field, and $\mathbb{Q}$ is their subfield
 * The complex numbers $\mathbb{C}$ are a field with $\mathbb{R}$ being their subfield.
 * the intermediate extension of $\mathbb{C}/\mathbb{Q}$ is $\mathbb{R}$ because $\mathbb{Q} \subset \mathbb{R} \subset \mathbb{C}$.
-
 # Semimodule
 Can be thought of as a module over a semiring $R$ and that it forms a commutative monoid with respect to addition.
 ## Module
@@ -157,6 +160,18 @@ $$
 $$
 (a+b)v=av+bv
 $$
+## Inner Product Space
+the product is written as $\langle\vec{v}, \vec{w}\rangle$ or just as a multiplication $\vec{v} \cdot \vec{w}$.
+the inner product space needs to cover the following criteria:
+* $\langle a\vec{u} + b\vec{v}, \vec{w}\rangle = a\langle\vec{u}, \vec{w}\rangle + b\langle\vec{v}, \vec{w}\rangle$
+* $\langle\vec{v}, \vec{v}\rangle$ with $\langle\vec{v}, \vec{v}\rangle = 0 \Leftrightarrow \vec{v} = 0$
+The ==**dot product**== is a form of the inner product such that $$\vec{u}\cdot \vec{v}=||\vec{u}||||\vec{v}||cos(\theta)$$
+## Normed Vector Space
+has the operation $\vert \vert \vec{v} \rvert \rvert := \sqrt{\langle\vec{v}, \vec{v}\rangle}$ which is the magnitude of a vector. Not all norms are defined that way however, and norms are more generally known to have the following criteria:
+* $\vert \vert \vec{v} \rvert \rvert \geq 0$ with $\vert \vert \vec{v} \rvert \rvert = 0 \Leftrightarrow \vec{v} = 0$
+* $\vert \vert c\vec{v} \rvert \rvert := \vert c \vert \vert \vert \vec{v} \rvert \rvert$ for scalar $c$
+* $\vert \vert \vec{u} + \vec{v} \rvert \rvert \leq \vert \vert \vec{u} \rvert \rvert + \vert \vert \vec{v} \rvert \rvert$
+When a vector is normalized, it is denoted by a hat symbol $\hat{v}$.
 ## Grassman Algebra (Exterior Algebra)
 A vector space which forms an associative algebra containing that vector space. It adds the exterior product, also known as the wedge product $\wedge$. It can be viewed as a more general version of the determinant, as it gives the signed area of the parallelogram formed by the vectors. The wedge product and anticommutative such that: $$u \wedge v = -v \wedge u$$and [[Relations#Antisymmetric|antisymmetric]]. If the wedge product is performed on two parallel vectors, their magnitude is $0$: $$|\lambda e_1 \wedge \delta e_1|=0$$
 It is left associative:

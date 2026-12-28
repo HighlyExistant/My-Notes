@@ -169,7 +169,7 @@ Let $Y$ be a subspace of $X$. Then a set $A$ is closed in $Y$ if and only if it 
 Let $Y\subset X$. If $A$ is closed on $Y$ and $Y$ is closed in $X$, then $A$ is closed in $X$. 
 ## Closure and Interior
 ### Interior of a Set
-Given a subset $A$ of a set $X$, the interior of the set $A$ is the union of all open sets ==**_in_**== $A$. Due to the union of arbitrary open sets being open, the interior of a set is also open. This is usually denoted as $$\text{Int}(A)$$If $A$ is open, then $$\text{Int}(A)=A$$
+Given a subset $A$ of a set $X$, the interior of the set $A$ is the union of all open sets ==**_in_**== $A$. Due to the union of arbitrary open sets being open, the interior of a set is also open. This is usually denoted as $$\text{Int}(A)\text{ or } A^\circ$$If $A$ is open, then $$\text{Int}(A)=A$$
 ### Closure of a Set
 Given a subset $A$ of a set $X$, the closure of the set $A$ is the intersection of all closed sets ==**_containing_**== $A$. Due to the intersection of arbitrary closed sets being closed, the closure of a set is also closed. These are usually denoted as $$\text{Cl}(A)=\overline{A}$$Some I've seen denote it as, given a set $X$ with topology ${\Large\tau}$: $$\text{cl}_{(X, {\Large\tau})}{(A)}$$
 The ordering of inclusion in the sets is: $$\text{Int}(A)\subseteq A\subseteq \overline{A}$$
@@ -312,3 +312,8 @@ The topology ${\Large\tau}$ consists of all the subsets $U\subseteq A$ such that
 2. Other sets are created as: $$p^{-1}(\bigcup_{a\in J}{U_a})=\bigcup_{a\in J}{p^{-1}(U_a)}$$$$p^{-1}(\bigcap_{i=1}^n{U_i})=\bigcap_{i=1}^n{p^{-1}(U_i)}$$
 ### Quotient Spaces
 Let $X$ be a topological space, and $X^*$ be a [[Set Theory#Partition of a set|partition]] of $X$. The surjective map $p: X\to X^*$ which brings an element of $X$ to the subset containing it in the partition, forms a quotient topology called "The quotient topology induced by $p$" and the space $X^*$ is called a ==**quotient space**==.
+
+
+# References
+1. [TOPOLOGY. SECOND EDITION. JAMES R. MUNKRES](https://eclass.uoa.gr/modules/document/file.php/MATH707/James%20R.%20Munkres%20Topology%20%20Prentice%20Hall%2C%20Incorporated%2C%202000%20by%20James%20R.%20Munkres%20%28z-lib.org%29.pdf):
+2. Walter Rudin Functional Analysis Second Edition

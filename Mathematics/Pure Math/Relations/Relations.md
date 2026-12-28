@@ -96,32 +96,37 @@ $$
 $$
 ### Modular Arithmetic as **Equality**
 Another way of writing modular arithmetic is by giving the binary relation $a=0$. If we take for example $4=0$, we find that any operation $a + 0 = a$, therefore in modular arithmetic $\text{mod}(4)$ $7 - 0 = 8 - 4=3$.
-## Transitive Closure
-The transitive closure of the set denoted $R^+$, is the ==**smallest binary relation**== on a set $A$. That is to say that for all elements where there is a transitive relation, the set $A=\{a, b, c\}$ such that $R=\{(a, b), (b, c), (a, c)\}$, it can be reduced to just $R^{+}=\{(a,b), (b,c)\}$, since $a\to c$ can be expressed as $a\to b \to c$.
 ## Preorder
 A binary relation that is ==**reflexive**== and ==**transitive**==. ==**it is not antisymmetric**==.
-### Reflexive Transitive Closure (Smallest Preorder)
-Is the transitive closure of a relation $(R) \cup (I)$ where $I$ is the identity relation. In other words it is the smallest preorder, by acquiring its transitive closure. Represented as $R^{*}$.
-## Partial Orders
-Is a binary relation that is ==**reflexive**==, ==**transitive**== and ==**antisymmetric**==. Not every element in the set needs to be comparable. That means ==**it is not strongly connected**==.
-### Partially Ordered Sets (Poset)
-These are represented as ordered pairs $P=(X, \leq)$ where $X$ is the set of elements and $\leq$ is the ordering.
-### Example
-Given a set of elements $A=\{a, b, c, d\}$ and a set of relations $$O=\{(x,x)|x\in A\}\cup\{(a,b), (b,c), (c,d)\}$$
-where we must remember that $(a,b)$ is $a\to b$, then we can see that these relations are reflexive, transitive and antisymmetric. If we want to find the number that follows $b$ then it is $c$, and the one that follows after would be $d$.
 ## Total Order
 Is a binary relation $\leq$ on some set $X$ such that it is ==**reflexive**==, ==**transitive**==, ==**antisymmetric**== and are ==**strongly connected**==. it also satisfies being ==**trichotomous**==.
 ## Strict Order
 Is a binary relation $<$ on some set $X$ such that it is ==**antireflexive**==, ==**transitive**==, ==**asymmetric**==.
+# Closures
+Podemos construir una relación con cualquier propiedad $P$ por utilizando: $$R^P=\bigcap_{R\subseteq \Gamma}{\Gamma}$$s.t. $\Gamma$ has property $P$.
 ## Symmetric Closure
-The union of the relation $\to$ with its converse $\leftarrow$. That is $(\to) \cup (\leftarrow)=\leftrightarrow$.
+The symmetric closure is how we can convert a relation $R$ into some relation with the symmetric property. The way we do this is by doing the union between $R$ and $R^{-1}$.
+## Transitive Closure
+The transitive closure of the set denoted $R^+$, is the ==**smallest binary relation**== on a set $A$. That is to say that for all elements where there is a transitive relation, the set $A=\{a, b, c\}$ such that $R=\{(a, b), (b, c), (a, c)\}$, it can be reduced to just $R^{+}=\{(a,b), (b,c)\}$, since $a\to c$ can be expressed as $a\to b \to c$.
 ## Reflexive Transitive Symmetric Closure
 Is the transitive closure of $(\leftrightarrow) \cup (I)$ where $I$ is the identity relation. Also known as its smallest ==**equivalence relation**== containing $\to$.
+### Reflexive Transitive Closure (Smallest Preorder)
+Is the transitive closure of a relation $(R) \cup (I)$ where $I$ is the identity relation. In other words it is the smallest preorder, by acquiring its transitive closure. Represented as $R^{*}$.
 # Operations on Relations
 ## Set-Theoretic Operations
 These are pretty intuitive, as it functions the same say, since relations are [[Set Theory|sets]]. 
 ### Examples
+#### Example 1
 Let $\tau_{(n)}$ denote a relation on $\mod n$ then: $$\begin{align}\tau_{(n)}\cap \tau_{(m)}\\\Rightarrow (a,b)\in \tau_{(n)}\cap \tau_{(m)}\text{ iff }n|a-b\wedge m|a-b\\\Rightarrow\text{lcm}(n,m)|a-b\\\Rightarrow \tau_{\text{lcm}(n,m)}\end{align}$$
+#### Example 2
+Let $\tau_{(n)}$ denote a relation on $\mod n$ then
+$$\begin{align}\tau_{(n)}\circ\tau_{(m)}\\\Rightarrow\exists c\in\mathbb{Z}\text{ s.t. } a\tau_{(m)} c\wedge a\tau_{(n)} c\\\Rightarrow m|a-c\wedge n|c-b\\\Rightarrow\text{por transitividad } d=\gcd(n,m)\Rightarrow d|n\wedge d|m\\\Rightarrow d|a-c\wedge d|c-b\\\Rightarrow n|a\wedge n|b\Rightarrow n|ax+by\\\Rightarrow d|a-c+c-b=a-b\\\Rightarrow a\tau_{(d)} b\Rightarrow (a,b)\in\tau_{(d)}\end{align}$$
+We then go the opposite direction. Take $$\tau_{(n)}\circ\tau_{(m)}=\tau_{(d)}$$
+Then $d|a-b$. By definition $\exists t\in\mathbb{Z}$ s.t. $a-b=db$. Por la identidad de Bezout: $$d=\gcd(n,m)=n k_1 + mk_2$$
+let $n_1=k_1 t$ and $n_2=k_2 t$. Therefore $$a-b=dt=(nk_1+mk_2)t=nk_1t + mk_2t$$
+therefore $$a-b=nn_1+mn_2$$
+Then we see that: $c=a-mn_2=b+nn_1$. Therefore $$mn_2=a-c$$FINALLY it means that: $$m|a-c$$We can apply the same logic to derive that: $$n|c-b$$
+My notes are a bit of a mess, my discrete math teacher did all the work.
 ## Inverse
 The inverse of a relation $R$ denoted $R^{-1}$, flips the ordered pairs. This means an element $(a,b)\in R$ will get mapped to the element $(b,a)\in R^{-1}$. If $R\subseteq A\times B$ then $R^{-1}\subseteq B\times A$. Another handy way of viewing it is: $$(a,b)\in R\Leftrightarrow (b,a)\in R^{-1}$$
 ## Composition
